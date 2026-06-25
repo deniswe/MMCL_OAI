@@ -1,0 +1,11 @@
+ID,SIDE,side,image_path,womac_pain,womac_total,koos_pain,nrs_pain,bmi,age,sex,target_high_pain
+9842266,1,right,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9842266/20051006/001,0.0,2.0,97.2,0.0,25.6,62.0,,1
+9842266,2,left,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9842266/20051006/001,0.0,0.0,100.0,0.0,25.6,62.0,,1
+9000099,1,right,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9000099/20050531/001,0.0,10.0,97.2,0.0,24.1,60.0,,1
+9000099,2,left,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9000099/20050531/001,0.0,23.0,88.9,0.0,24.1,60.0,,1
+9531901,1,right,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9531901/20050623/001,5.0,32.0,66.7,7.0,32.7,59.0,,1
+9531901,2,left,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9531901/20050623/001,5.0,40.0,61.1,8.0,32.7,59.0,,1
+9355228,1,right,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9355228/20051026/001,0.0,0.0,100.0,0.0,24.4,47.0,,1
+9355228,2,left,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9355228/20051026/001,0.0,0.0,100.0,0.0,24.4,47.0,,1
+9627197,1,right,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9627197/20050720/001,0.0,0.0,100.0,0.0,29.7,47.0,,1
+9627197,2,left,/vol/miltank/projects/practical_sose26/Osteoarthritis/Xray_base/download/image03/00m/0.E.1/9627197/20050720/001,0.0,0.0,97.2,0.0,29.7,47.0,,1

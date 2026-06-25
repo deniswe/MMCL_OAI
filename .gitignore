@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environments
+env/
+.env
+
+
+# Experiment outputs and logs
+logs/
+outputs/
+runs/
+wandb/
+mlruns/
+
+# Large model/data artifacts
+data/oai_1year_mmcl/
+data/oai_tiny
+*.ckpt
+*.pt
+*.pth
+*.csv
+
+# Hydra
+.hydra/

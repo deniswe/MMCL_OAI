@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - _self_
+
+model: resnet50
+lr: 3.e-3
+img_size: 128
+embedding_dim: 2048
